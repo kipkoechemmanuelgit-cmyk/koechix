@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koechix v1</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Koechix v1</h1>
+    <p>Powered by Kipkoech Emmanuel – Koechii’sTechHub</p>
+  </header>
+
+  <main>
+    <section id="coins">
+      <h2>Mine Koem Coins</h2>
+      <p>Balance: <span id="balance">5</span> Koem Coins</p>
+      <button onclick="mineCoin()">⛏️ Start Mining</button>
+      <progress id="mineProgress" value="0" max="100"></progress>
+    </section>
+
+    <section id="send">
+      <h2>Send Koem Coins</h2>
+      <input id="recipient" placeholder="Recipient username">
+      <input id="amount" type="number" placeholder="Amount">
+      <button onclick="sendCoin()">💸 Send</button>
+    </section>
+
+    <section id="bots">
+      <h2>Available Bots</h2>
+      <ul id="botList">
+        <li>🤖 King Koechii V1 – <a href="https://heroku.com/deploy" target="_blank">Deploy</a></li>
+      </ul>
+      <input id="newBot" placeholder="Bot name">
+      <button onclick="addBot()">➕ Add Bot</button>
+    </section>
+
+    <section id="movies">
+      <h2>Latest Movies</h2>
+      <div class="movie">
+        <img src="https://via.placeholder.com/150" alt="Movie Poster">
+        <p>Sample Movie 1</p>
+        <a href="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4" target="_blank">Download</a>
+      </div>
+      <div class="movie">
+        <img src="https://via.placeholder.com/150" alt="Movie Poster">
+        <p>Sample Movie 2</p>
+        <a href="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_2mb.mp4" target="_blank">Download</a>
+      </div>
+    </section>
+
+    <section id="explore">
+      <h2>Explore Koechii’sTechHub</h2>
+      <button>📚 Learn</button>
+      <button>🔍 Explore More Apps</button>
+      <button>😀 Happy Clients: <span id="clients">120</span></button>
+      <button>🚀 Ongoing Projects: <span id="projects">8</span></button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
